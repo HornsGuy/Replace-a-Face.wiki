@@ -40,5 +40,5 @@ The source code in this tool is free to use by anyone as long as you link to thi
 2. In the new window, select the favorite you wish to modify from the list, and click the _Modify_ button
 3. In the new window, change the name or face key, then click the _Save_ button, the change will be saved
 
-> NOTE: If you decide to use this tool, understand that it has a very real chance of **corrupting** your profiles. Reverse engineering these files is not a perfect science and things can go wrong. I added the ability to backup profiles.dat for this very reason, and I suggest anyone using this tool to backup regularly.
+> NOTE: By using this tool you understand that it has a chance to **corrupt** your profiles. Reverse engineering these files is not a perfect science and things can go wrong. I added the ability to backup profiles.dat for this very reason, and I suggest anyone using this tool to backup regularly. 
 
