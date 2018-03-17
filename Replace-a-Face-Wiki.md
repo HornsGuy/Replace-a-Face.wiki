@@ -6,7 +6,6 @@ This tool works by opening profiles.dat and reading/writing information about th
 The source code in this tool is free to use by anyone as long as you link to this repository somewhere in your documentation. 
 
 
-***
 
 ## How to Use Basic Features
 #### Backing Up Your Profiles:
@@ -42,4 +41,4 @@ The source code in this tool is free to use by anyone as long as you link to thi
 3. In the new window, change the name or face key, then click the _Save_ button, the change will be saved
 
 > NOTE: If you decide to use this tool, understand that it has a very real chance of **corrupting** your profiles. Reverse engineering these files is not a perfect science and things can go wrong. I added the ability to backup profiles.dat for this very reason, and I suggest anyone using this tool to backup regularly.
-***
+
