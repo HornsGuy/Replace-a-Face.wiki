@@ -7,7 +7,10 @@ This tool works by opening profiles.dat and reading/writing information about th
 
 The source code in this tool is free to use by anyone as long as you link to this repository somewhere in your documentation. 
 
+# Linux Use
 
+1. Copy "$HOME/.mbwarband/profiles.dat" to "$HOME/.wine/drive_c/users/<username>/Application Data/Mount&Blade Warband/profiles.dat"
+2. Run "wine ./Replace-a-Face.exe" and copy your code
 
 ## How to Use Basic Features
 #### Backing Up Your Profiles:
